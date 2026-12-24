@@ -53,10 +53,21 @@ jobs:
       # The browser tests need a freshly seeded demo.
       - uses: actions/setup-node@v4
         with: { node-version: "24" }
-      - run: |
+      - name: Restart in demo mode
+        run: |
           sed -i '$a DEMO_MODE=true' .env
           docker compose up -d --wait api web
-          docker compose run --rm setup seed --reset
-          npm --prefix contracts/e2e ci
-          npx --prefix contracts/e2e playwright install --with-deps chromium
-          cd contracts/e2e && APP_BASE_URL=http://localhost:5273 BROWSER_CHANNEL=chromium npx playwright test flows guides
+      - name: Seed the demo
+        run: docker compose run --rm setup seed --reset
+      - name: Install the browser tests
+        run: |
+          cd contracts/e2e
+          npm ci
+          npx playwright install --with-deps chromium
+      - name: Browser tests
+        working-directory: contracts/e2e
+        # The "github" reporter turns failures into messages on the run's summary page.
+        run: APP_BASE_URL=http://localhost:5273 BROWSER_CHANNEL=chromium npx playwright test flows guides --reporter=list,github
+      - name: Server logs
+        if: failure()
+        run: docker compose logs --tail 100 api setup web
