@@ -5,10 +5,6 @@ sidebar:
   order: 6
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 The **CPCSC readiness** page shows facts about the Canadian Program for Cyber Security Certification, for defence suppliers, and tracks a Level 1 checklist. Every role can open it.
 
 :::note

@@ -5,10 +5,6 @@ sidebar:
   order: 7
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 Use this for a set of controls of your own, such as internal rules. If you already have them in a file, [import it](/use-cases/move-framework/#1-import-the-target-framework) instead. You need permission to create frameworks (Org Admin or Compliance Manager). Only your organization sees your framework.
 
 ## 1. Create the framework

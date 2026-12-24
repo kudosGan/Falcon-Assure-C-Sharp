@@ -1,0 +1,26 @@
+{
+  "retrieved_on": "2026-12-23",
+  "overview_url": "https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/program-overview.html",
+  "level1_url": "https://www.canada.ca/en/public-services-procurement/services/industrial-security/security-requirements-contracting/cyber-security-certification-defence-suppliers-canada/cyber-security-certification-level1.html",
+  "levels": [
+    {"level": 1, "controls": "13", "assessment": "Annual cyber security self-assessment"},
+    {"level": 2, "controls": "98", "assessment": "External assessment by an accredited certification body, plus an annual affirmation"},
+    {"level": 3, "controls": "130+", "assessment": "Assessment by National Defence, plus an annual affirmation",
+     "note": "The program overview says 130+. The Cyber Centre publication ITSP.10.038 gives 201. Confirm with the official Level 3 documents."}
+  ],
+  "level1_controls": [
+    ["03.01.01", "Account management"],
+    ["03.01.02", "Access enforcement"],
+    ["03.01.20", "Use of external systems"],
+    ["03.01.22", "Publicly accessible content"],
+    ["03.05.01", "User identification, authentication, and re-authentication"],
+    ["03.05.02", "Device identification and authentication"],
+    ["03.05.03", "Multi-factor authentication"],
+    ["03.08.03", "Media sanitization"],
+    ["03.10.01", "Physical access authorizations"],
+    ["03.10.07", "Physical access control"],
+    ["03.13.01", "Boundary protection"],
+    ["03.14.01", "Flaw remediation"],
+    ["03.14.02", "Malicious code protection"]
+  ]
+}

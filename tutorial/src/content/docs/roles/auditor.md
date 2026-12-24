@@ -5,10 +5,6 @@ sidebar:
   order: 4
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 The Auditor role has read access to every area. Demo account: `auditor@northwind.example`.
 
 ## Review a system
@@ -29,6 +25,6 @@ For a [CPCSC Level 1 checklist](/use-cases/cpcsc-readiness/), open **CPCSC readi
 
 ## Limits
 
-You cannot create, edit, approve, upload or delete compliance records. The **Organization** tab is visible, but saving has no effect. You can still change your own language, password and MFA under **My account**.
+You cannot create, edit, approve, upload or delete compliance records. You can open the **Organization** tab, but its fields are greyed out. You can still change your own language, password and MFA under **My account**.
 
 If the organization tags systems with attributes, you see a tagged system only if your account holds all its attributes. Ask the Org Admin to check this before an audit.

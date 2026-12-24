@@ -5,10 +5,6 @@ sidebar:
   order: 1
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 The Org Admin can read, create, edit and delete in every area, and sees every system regardless of attributes. The person who creates an organization gets this role. Demo account: `admin@northwind.example`.
 
 You can also [start a CPCSC Level 1 checklist](/use-cases/cpcsc-readiness/) and [create your own framework](/use-cases/custom-framework/).

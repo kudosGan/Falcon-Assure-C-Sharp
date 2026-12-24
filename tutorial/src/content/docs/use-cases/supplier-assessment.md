@@ -5,10 +5,6 @@ sidebar:
   order: 2
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 :::note[CPCSC]
 For a CPCSC Level 1 checklist, use the **CPCSC readiness** page ([open it](http://localhost:5273/app/readiness) in a local installation) and follow [Work through a CPCSC Level 1 checklist](/use-cases/cpcsc-readiness/). For Level 2, [add the Canadian catalogues](/use-cases/move-framework/#add-the-canadian-catalogues) and create a system with **ITSP.10.171** and the **CPCSC Level 2** baseline. No Level 3 list is included. To assess against another framework, [import it](/use-cases/move-framework/#1-import-the-target-framework) from the official publication. The steps below work with any framework. Finishing them is not a certification.
 :::

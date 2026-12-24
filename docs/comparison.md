@@ -28,3 +28,27 @@
 - The landing page has two buttons ("Falcon Application" and "See the product"); the prompt asks for one.
 - `frontend/` has no `.dockerignore`, so a local `node_modules` would be copied into the image
   (added here; it is configuration only).
+
+## Phases 1 to 7 (2026-12-24), Windows, no Docker
+
+| Check | Result |
+|---|---|
+| xUnit | 55 passed |
+| Contract API tests, unmodified | 9 of 9 passed |
+| Playwright flows and guides, unmodified | 16 of 16 passed |
+| Front-end Vitest and type check | 3 passed, from a path without `#` |
+| Canadian import against the Python parsers | Same IDs and text: 922, 1248, 98 |
+| Backup and restore (local) | Restored into a scratch database with equal row counts |
+| Vulnerable packages (NuGet, npm) | None reported |
+| `docker compose up` | Not tested: Docker is not installed |
+| Real Claude, Ollama, Stripe and SMTP services | Not called: tests use fakes |
+
+### Differences from the Python edition
+
+- The front end has a header and footer that the Python edition does not (asked for in this project).
+- PDF layout differs: MigraDoc here.
+- Maintenance commands are `dotnet Falcon.Api.dll migrate | catalog | canada | seed | setup`.
+
+### To fix in the Python edition too
+
+- MFA secrets unencrypted, no Content-Security-Policy, SMTP without TLS (see the security review).

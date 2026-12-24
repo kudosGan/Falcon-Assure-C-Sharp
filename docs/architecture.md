@@ -10,7 +10,7 @@
 |---|---|
 | `backend/src/Falcon.Api` | HTTP endpoints |
 | `backend/src/Falcon.Worker` | Background jobs |
-| `backend/src/Falcon.Data` | Settings, migrations, database access |
+| `backend/src/Falcon.Data` | Settings, database, business rules, AI, documents, importers |
 | `backend/tests/Falcon.Tests` | xUnit tests |
 | `contracts/` | Copied from the Python edition. Never edited here |
 | `frontend/` | The React app, copied; only configuration changes |
@@ -24,7 +24,7 @@ database -> `setup` (creates the app role, runs migrations) -> API and worker ->
 ## Two database accounts
 
 `falcon_owner` runs migrations. The API and worker connect as `falcon_app`, which is not a superuser,
-cannot bypass row-level security and owns no tables. From Phase 1 every request sets `app.org_id`
+cannot bypass row-level security and owns no tables. Every request sets `app.org_id`
 inside its transaction, and the policies filter on it.
 
 ## Data model

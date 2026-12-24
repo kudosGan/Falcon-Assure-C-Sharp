@@ -5,15 +5,23 @@ sidebar:
   order: 3
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
-Use this to move a system from one framework to another, for example from ITSG-33 to ITSP.10.033. Downloading these two catalogues is [not available yet in this edition](#add-the-canadian-catalogues), and **mappings between them are not included**. You supply the mapping file, from a source you are allowed to use. To type in a framework by hand, see [Create your own framework](/use-cases/custom-framework/).
+Use this to move a system from one framework to another, for example from ITSG-33 to ITSP.10.033. You can [add these two catalogues](#add-the-canadian-catalogues) with one command, but **mappings between them are not included**. You supply the mapping file, from a source you are allowed to use. To type in a framework by hand, see [Create your own framework](/use-cases/custom-framework/).
 
 ## Add the Canadian catalogues
 
-Downloading ITSG-33, ITSP.10.033 and ITSP.10.171 is not available yet in this edition, and there is no command for it. The details below describe the Python edition.
+This step is for the person who runs the installation. It downloads ITSG-33, ITSP.10.033 and ITSP.10.171 from the Canadian Centre for Cyber Security, so the computer needs internet access.
+
+1. Make sure the application has been set up and its database is running.
+2. In the `backend` folder of the project, run:
+
+```
+dotnet run --project src/Falcon.Api -- canada
+```
+
+3. Wait for one line per framework. It says how many controls were imported, or `already present`.
+4. Open **Frameworks** and check the **All frameworks** table.
+
+The setup script does not run this command for you. The frameworks are shared by every organization in the installation.
 
 :::caution
 Government of Canada text may be copied for non-commercial purposes. Using it in a paid product needs written permission first. See the [terms and conditions](https://www.canada.ca/en/transparency/terms.html).

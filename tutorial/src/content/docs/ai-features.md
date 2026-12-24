@@ -3,10 +3,6 @@ title: AI features
 description: What the AI does, where data goes and how you stay in control.
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 AI output is a draft. It is saved to your records only when a person accepts it, and it never sets a control's compliance status.
 
 ## Providers
@@ -50,7 +46,7 @@ It searches your organization's records that your role may read. The search matc
 
 ## Draft history
 
-**Draft history** lists past requests with provider, prompt version and outcome. **Open** reopens an undecided draft. You see your own; the Org Admin sees all.
+**Draft history** lists past requests with provider, prompt version and outcome. **Open** reopens an undecided draft (questions have no draft to reopen). You see your own; the Org Admin sees all.
 
 ## Turn AI off or limit it
 

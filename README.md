@@ -1,7 +1,5 @@
 # Falcon Assure (C# edition)
 
-> **Work in progress.** Phase 0 of 7: the foundations. There is no sign-in or data yet.
-
 A second backend, in ASP.NET Core, for the same product as the Python edition. Both follow `contracts/`.
 
 ## Before you start
@@ -11,7 +9,7 @@ tests and the tutorial build). Use a name such as `falcan-csharp`.
 
 ## Run it
 
-With Docker (not tested yet):
+With Docker (not tested on the author's machine; CI runs it):
 
     cp .env.example .env      # set the two database passwords
     docker compose up --build
@@ -19,6 +17,12 @@ With Docker (not tested yet):
 On Windows without Docker (.NET 10, Node 24, Python 3.12+ for the bundled PostgreSQL):
 
     powershell -ExecutionPolicy Bypass -File start.ps1
+
+The first start downloads the NIST catalogues. For demo data, set `DEMO_MODE=true` in `.env`, start again,
+and sign in as `admin@northwind.example` (or `manager@`, `owner@`, `auditor@`) with `Demo-Falcon-2026!`.
+Otherwise create your organization on the sign-up page.
+
+AI uses a built-in mock until you set `ANTHROPIC_API_KEY`, or choose Ollama in the organization settings.
 
 | Open | Address |
 |---|---|
@@ -32,8 +36,14 @@ On Windows without Docker (.NET 10, Node 24, Python 3.12+ for the bundled Postgr
     powershell -ExecutionPolicy Bypass -File scripts/db.ps1     # or any PostgreSQL with pgvector on 5433
     dotnet test backend
     npm --prefix frontend test
-    pytest contracts/api_tests -k health     # with API_BASE_URL=http://localhost:8100 and the API running
+    pytest contracts/api_tests               # with API_BASE_URL=http://localhost:8100 and the API running
+    cd contracts/e2e; npm ci; npx playwright test flows guides   # APP_BASE_URL=http://localhost:5273, fresh demo
 
 Stop the local database with `scripts/db.ps1 stop`.
 
-More in [docs](docs/).
+## Backups
+
+    powershell -ExecutionPolicy Bypass -File scripts/backup.ps1     # local
+    sh scripts/backup.sh                                            # Docker
+
+More in [docs](docs/): [deployment](docs/deployment.md), [security review](docs/security-review.md).

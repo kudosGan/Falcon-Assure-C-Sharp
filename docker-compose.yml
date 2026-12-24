@@ -11,6 +11,19 @@ x-env: &env
   APP_ORIGIN: ${APP_ORIGIN:-http://localhost:5273}
   ACADEMY_URL: ${ACADEMY_URL:-http://localhost:4421}
   REDIS_URL: redis://redis:6379/0
+  COOKIE_SECURE: ${COOKIE_SECURE:-false}
+  AI_MODEL: ${AI_MODEL:-claude-sonnet-5-6}
+  ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+  OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+  OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.1}
+  STRIPE_SECRET_KEY: ${STRIPE_SECRET_KEY:-}
+  STRIPE_PRICE_ID: ${STRIPE_PRICE_ID:-}
+  STRIPE_WEBHOOK_SECRET: ${STRIPE_WEBHOOK_SECRET:-}
+  SMTP_HOST: ${SMTP_HOST:-mailpit}
+  SMTP_PORT: ${SMTP_PORT:-1025}
+  UPLOAD_DIR: /srv/uploads
+  DATA_DIR: /srv/data
+  DB_POOL_SIZE: ${DB_POOL_SIZE:-60}
 
 services:
   db:
@@ -32,8 +45,9 @@ services:
     ports: ["127.0.0.1:8125:8025"]
   setup:
     build: { context: ./backend, target: api }
-    command: ["migrate"]
+    command: ["setup"]   # schema, NIST catalogue, and demo data when DEMO_MODE=true
     environment: *env
+    volumes: [uploads:/srv/uploads, catalogue:/srv/data]
     depends_on:
       db: { condition: service_healthy }
   api:
@@ -62,3 +76,4 @@ services:
 volumes:
   dbdata:
   uploads:
+  catalogue:

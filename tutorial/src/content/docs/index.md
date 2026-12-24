@@ -14,10 +14,6 @@ hero:
       variant: minimal
 ---
 
-:::caution[The C# edition is under construction]
-Today only the [landing page, the product page and two API addresses](/getting-started/#what-works-today) work. There is no sign-in, data or demo yet. The other guides were written for the Python edition and have not been verified against this one.
-:::
-
 Start with [Getting started](/getting-started/). All screenshots use fictional demo data.
 
 **Use cases**

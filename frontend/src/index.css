@@ -1,3 +1,16 @@
 @import "tailwindcss";
 
-body { background: #f7f5f1; color: #1c1917; }
+/* Navy and cyan, matching the other MurphyGAN products. The pages use the "teal" class names, so the
+   palette is redefined here instead of renaming every class. */
+@theme {
+  --color-teal-50: #eaf6fd;
+  --color-teal-100: #d8ecff;
+  --color-teal-300: #19b8f2;
+  --color-teal-700: #0e86d1;
+  --color-teal-800: #0b73b8;
+  --color-teal-900: #0d2547;
+  --color-teal-950: #06142a;
+  --font-sans: "Segoe UI", system-ui, sans-serif;
+}
+
+body { background: #f5f7fb; color: #1b2333; }

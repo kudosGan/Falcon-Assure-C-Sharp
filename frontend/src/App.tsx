@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { useQueryClient } from '@tanstack/react-query';
 import { Link, NavLink, Route, Routes, useNavigate } from 'react-router-dom';
 import { api, ApiError, setCsrf } from './api/client';
+import { SiteFooter } from './chrome';
 import { adoptLanguage, getLanguage, t } from './i18n';
 import { Platform, Settings, UserPage, Users } from './pages/admin';
 import { Assistant, Reports } from './pages/assistant';
@@ -107,6 +108,7 @@ function Shell() {
             </Routes>
           )}
         </main>
+        <SiteFooter />
       </div>
     </div>
   );

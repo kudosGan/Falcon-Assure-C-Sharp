@@ -314,6 +314,7 @@
   "Search controls, e.g. AC-2": "Rechercher des contrôles, p. ex. AC-2",
   "Security plan (SSP)": "Plan de sécurité du système",
   "See the product": "Voir le produit",
+  "Open in the application": "Ouvrir dans l’application",
   "See your posture": "Voyez votre posture",
   "Select controls": "Choisir les contrôles",
   "Set up MFA": "Configurer l’AMF",
@@ -414,5 +415,13 @@
   "{met} of {total} controls met": "{met} contrôles satisfaits sur {total}",
   "{n} controls inherited": "{n} contrôles hérités",
   "{product} Academy": "Académie {product}",
-  "{product} holds your frameworks, systems, assessments, evidence, risks and action plans. AI can draft text for you; a person always decides.": "{product} conserve vos référentiels, systèmes, évaluations, preuves, risques et plans d’action. L’IA peut rédiger pour vous; une personne décide toujours."
+  "{product} holds your frameworks, systems, assessments, evidence, risks and action plans. AI can draft text for you; a person always decides.": "{product} conserve vos référentiels, systèmes, évaluations, preuves, risques et plans d’action. L’IA peut rédiger pour vous; une personne décide toujours.",
+  "Govern. Risk. Comply.": "Gouverner. Risques. Conformité.",
+  "Main": "Principal",
+  "Home": "Accueil",
+  "Product": "Produit",
+  "Tutorial": "Tutoriel",
+  "Login": "Connexion",
+  "{product} is registered and is part of MurphyGAN.": "{product} est enregistré et fait partie de MurphyGAN.",
+  "All rights reserved.": "Tous droits réservés."
 }

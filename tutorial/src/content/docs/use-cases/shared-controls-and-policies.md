@@ -5,10 +5,6 @@ sidebar:
   order: 5
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 ## Shared services
 
 ### Set up the service

@@ -35,14 +35,13 @@ jobs:
         working-directory: frontend
       - run: npm ci && npm run build
         working-directory: tutorial
-      # Only the contract tests for finished phases; widen the filter as phases land.
       - name: Contract tests
         run: |
           pip install pytest httpx
-          dotnet run --project backend/src/Falcon.Api -- migrate
+          dotnet run --project backend/src/Falcon.Api -- setup
           nohup dotnet run --project backend/src/Falcon.Api > api.log 2>&1 &
           timeout 90 sh -c 'until curl -sf http://localhost:8100/api/health; do sleep 2; done'
-          API_BASE_URL=http://localhost:8100 pytest -q contracts/api_tests -k health
+          API_BASE_URL=http://localhost:8100 pytest -q contracts/api_tests
   compose:
     runs-on: ubuntu-latest
     steps:
@@ -51,3 +50,13 @@ jobs:
           printf 'OWNER_DB_PASSWORD=ci-owner-password\nAPP_DB_PASSWORD=ci-app-password\n' > .env
           docker compose up -d --build --wait api web
           curl -sf http://localhost:5273/api/health
+      # The browser tests need a freshly seeded demo.
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - run: |
+          sed -i '$a DEMO_MODE=true' .env
+          docker compose up -d --wait api web
+          docker compose run --rm setup seed --reset
+          npm --prefix contracts/e2e ci
+          npx --prefix contracts/e2e playwright install --with-deps chromium
+          cd contracts/e2e && APP_BASE_URL=http://localhost:5273 BROWSER_CHANNEL=chromium npx playwright test flows guides

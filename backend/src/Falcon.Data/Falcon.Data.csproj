@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Migrations\0001_initial.sql" LogicalName="0001_initial.sql" />
+    <EmbeddedResource Include="Data\cpcsc.json" LogicalName="cpcsc.json" />
   </ItemGroup>
 
   <PropertyGroup>
@@ -11,8 +12,18 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.11.3" />
+    <PackageReference Include="Anthropic" Version="13.25.0" />
+    <PackageReference Include="ExcelDataReader" Version="3.9.0" />
+    <PackageReference Include="Konscious.Security.Cryptography.Argon2" Version="1.3.1" />
     <PackageReference Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
     <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.4" />
+    <PackageReference Include="PdfPig" Version="0.1.16" />
+    <!-- Keep below 6.5: from 6.5 on PDFsharp is AGPL-3.0; 6.2.x is MIT. -->
+    <PackageReference Include="PDFsharp-MigraDoc" Version="[6.2.4]" />
+    <!-- PDFsharp 6.2 asks for 8.0.1, which has published advisories. -->
+    <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.*" />
+    <PackageReference Include="StackExchange.Redis" Version="3.6.0" />
   </ItemGroup>
 
 </Project>

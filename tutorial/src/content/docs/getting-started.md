@@ -1,39 +1,24 @@
 ---
 title: Getting started
-description: What works in the C# edition today, and what is not available yet.
+description: Start Falcon Assure, sign in and find your way around.
 ---
 
-Falcon Assure is designed to keep your frameworks, systems, assessments, evidence, risks and action plans in one place. The C# edition is under construction.
+Falcon Assure keeps your frameworks, systems, assessments, evidence, risks and action plans in one place.
 
-## What works today
+## Open the application
 
-These addresses assume the application is running on your own machine. On Windows without Docker, run this in the project folder:
+These guides use the addresses of an installation on your own machine. On Windows without Docker, run this in the project folder:
 
 ```
 powershell -ExecutionPolicy Bypass -File start.ps1
 ```
 
 1. Open `http://localhost:5273/`. This is the landing page.
-2. Select **See the product** to open the product page, `http://localhost:5273/product`.
-
-The product page describes the use cases, with pictures of features that do not work here yet. The **Falcon Application** button on the landing page and the **Sign in** button on the product page open a sign-in form, but you cannot sign in yet.
-
-Two API addresses also answer:
-
-| Address | What it returns |
-|---|---|
-| `http://localhost:8100/api/health` | Whether the API can reach its database |
-| `http://localhost:8100/api/config` | Public settings, such as the product name |
-
-## Not available yet
-
-:::caution
-The rest of this page was written for the Python edition. These features are not available in the C# edition yet, and the steps have not been verified against it. All screenshots use fictional demo data.
-:::
+2. Select **Falcon Application** to sign in, or **See the product** to read about the main use cases first.
 
 ## Sign in to the demo
 
-This needs sign-in and demo mode.
+The demo is there when the installation runs in demo mode.
 
 1. Open `http://localhost:5273/product`.
 2. Select **Try the demo**. The **Email** and **Password** fields are filled in for you.
@@ -48,7 +33,7 @@ This needs sign-in and demo mode.
 | `owner@northwind.example` | Control Owner | [Control Owner](/roles/control-owner/) |
 | `auditor@northwind.example` | Auditor | [Auditor](/roles/auditor/) |
 
-The password for all four is `Demo-Falcon-2026!`. A yellow banner, **Demo data — fictional organization**, shows that you are in a demo organization.
+You can also select **Login** at the top of any public page and type an account yourself. The password for all four is `Demo-Falcon-2026!`. A yellow banner, **Demo data — fictional organization**, shows that you are in a demo organization.
 
 ## Create your own organization
 
@@ -79,7 +64,13 @@ The menu on the left shows only what your role can read.
 
 On the **Dashboard**, **Compliant share of applicable controls** leaves out controls marked **Not applicable**. **Export PDF** downloads the dashboard. **Notifications**, at the top right, lists things that need your attention.
 
-Which frameworks are there? The demo has NIST SP 800-53 Rev. 5 with the Low, Moderate, High and Privacy baselines, and **CPCSC Level 1 ITSP.10.171** with [control IDs and titles only](/use-cases/cpcsc-readiness/). ITSG-33, ITSP.10.033 and ITSP.10.171 are [not available yet in this edition](/use-cases/move-framework/#add-the-canadian-catalogues). You can [import a framework](/use-cases/move-framework/) or [create your own](/use-cases/custom-framework/). On the **Frameworks** page, choose the one you want in the **Framework** list.
+## Frameworks
+
+Installed for you: NIST SP 800-53 Rev. 5 with the Low, Moderate, High and Privacy baselines, NIST SP 800-171 Rev. 3, NIST Cybersecurity Framework 2.0, and **CPCSC Level 1**.
+
+ITSG-33, ITSP.10.033 and ITSP.10.171 are [added with one command](/use-cases/move-framework/#add-the-canadian-catalogues). You can also [import a framework](/use-cases/move-framework/#1-import-the-target-framework) or [create your own](/use-cases/custom-framework/).
+
+On the **Frameworks** page, select a name in the **All frameworks** table, or choose it in the **Framework** list, to read its controls.
 
 ## Secure your account
 

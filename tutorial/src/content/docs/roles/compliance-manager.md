@@ -5,10 +5,6 @@ sidebar:
   order: 2
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 Demo account: `manager@northwind.example`.
 
 | Area | Access |
@@ -24,9 +20,9 @@ Demo account: `manager@northwind.example`.
 - [Start a CPCSC Level 1 checklist](/use-cases/cpcsc-readiness/).
 - Keep the [risk register](/use-cases/manage-risk/) and action plans.
 - Publish [policies](/use-cases/shared-controls-and-policies/) and apply them to systems.
-- Export from **Reports**. To save a layout, choose a **Dataset**, give a **Name**, adjust **Fields (comma separated)** and optionally a filter, then select **Save template**.
+- Export from **Reports**. To save a layout, choose a **Dataset**, give a **Name**, adjust **Fields (comma separated)** and, if you want a filter, set **Filter field** and **Filter contains**. Then select **Save template**. Your template appears under **Saved report templates** with **CSV** and **PDF** links.
 
 ## Limits
 
-- You cannot add or change users or roles, or save organization settings. The **Organization** tab is visible, but saving has no effect.
+- You cannot add or change users or roles, or save organization settings. You can open the **Organization** tab, but its fields are greyed out: "You can view these settings but not change them."
 - Attributes apply to you: you see a tagged system only if you hold all its attributes.

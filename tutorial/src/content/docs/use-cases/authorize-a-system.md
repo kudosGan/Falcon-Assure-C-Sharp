@@ -5,10 +5,6 @@ sidebar:
   order: 1
 ---
 
-:::caution[Not available yet in the C# edition]
-The C# edition is under construction, with no sign-in or data yet. This guide was written for the Python edition and has not been verified against this one. See [what works today](/getting-started/#what-works-today).
-:::
-
 A system moves through five stages: **Scope**, **Assess**, **Review**, **Authorize**, **Authorized**.
 
 You need two people: one to assess and another to approve. With the default settings, the owner of a control cannot approve it. In the demo, sign in as the Org Admin or Compliance Manager and make **Casey Owner (demo)** the system owner.

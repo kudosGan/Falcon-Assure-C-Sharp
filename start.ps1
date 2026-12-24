@@ -4,8 +4,8 @@ Set-Location $PSScriptRoot
 
 ./scripts/db.ps1
 dotnet tool restore --tool-manifest backend/dotnet-tools.json
-dotnet run --project backend/src/Falcon.Api -- migrate
-if ($LASTEXITCODE -ne 0) { throw 'Migration failed' }
+dotnet run --project backend/src/Falcon.Api -- setup   # schema, NIST catalogue, demo data when DEMO_MODE=true
+if ($LASTEXITCODE -ne 0) { throw 'Setup failed' }
 if (-not (Test-Path frontend/node_modules)) { npm.cmd --prefix frontend ci }
 
 function Start-Window([string]$folder, [string]$command) {
