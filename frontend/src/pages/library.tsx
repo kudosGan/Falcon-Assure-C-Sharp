@@ -26,13 +26,15 @@ export function Frameworks() {
     for (const [k, v] of Object.entries(values)) if (v !== null && v !== undefined) body.append(k, v);
     return body;
   };
-  const importFramework = useAction((v: any) => api('POST', '/api/frameworks/import', { body: form(v) }), () => setPanel(''));
+  // A slow save must close only its own panel, not one opened while it was running.
+  const close = (done: typeof panel) => setPanel((open) => (open === done ? '' : open));
+  const importFramework = useAction((v: any) => api('POST', '/api/frameworks/import', { body: form(v) }), () => close('import'));
   const importMappings = useAction((v: any) => api('POST', '/api/mappings/import', { body: form(v) }));
   const suggest = useAction((v: any) => api('POST', '/api/ai/suggest-mappings', { body: v }), setDraft);
   const remove = useAction((fid: number) => api('DELETE', '/api/frameworks/{framework_id}', { path: { framework_id: fid } }), () => setChosen(0));
 
-  const create = useAction((v: any) => api('POST', '/api/frameworks', { body: v }), (f) => { setChosen(f.id); setFamily(''); setPage(0); setPanel(''); });
-  const addControl = useAction((v: any) => api('POST', '/api/frameworks/{framework_id}/controls', { path: { framework_id: id }, body: v }), () => setPanel(''));
+  const create = useAction((v: any) => api('POST', '/api/frameworks', { body: v }), (f) => { setChosen(f.id); setFamily(''); setPage(0); close('new'); });
+  const addControl = useAction((v: any) => api('POST', '/api/frameworks/{framework_id}/controls', { path: { framework_id: id }, body: v }), () => close('control'));
 
   const current = frameworks.data?.find((f) => f.id === id);
   return (
