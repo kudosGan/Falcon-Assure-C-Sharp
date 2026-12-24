@@ -1,0 +1,4323 @@
+{
+ "note": "Fictional demo data",
+ "organizations": [
+  {
+   "name": "Northwind Aerospace (Demo)",
+   "slug": "demo-northwind",
+   "users": [
+    {
+     "email": "admin@northwind.example",
+     "name": "Alex Admin (demo)",
+     "role": "Org Admin"
+    },
+    {
+     "email": "manager@northwind.example",
+     "name": "Morgan Manager (demo)",
+     "role": "Compliance Manager"
+    },
+    {
+     "email": "owner@northwind.example",
+     "name": "Casey Owner (demo)",
+     "role": "Control Owner"
+    },
+    {
+     "email": "auditor@northwind.example",
+     "name": "Jordan Auditor (demo)",
+     "role": "Auditor"
+    }
+   ],
+   "systems": [
+    {
+     "name": "Corporate Identity Service",
+     "description": "DEMO shared sign-in and account management.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": true
+    },
+    {
+     "name": "Supplier Portal",
+     "description": "DEMO web portal where suppliers exchange purchase orders.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": false
+    },
+    {
+     "name": "Payroll System",
+     "description": "DEMO payroll processing for employees.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": false
+    }
+   ],
+   "assessments": [
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-17",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-22",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-17",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-22",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-2",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-2(2)",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-3",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-4",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-1",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-3",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-4",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-5",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-6",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-7(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(8)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(12)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-5(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-13",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-14",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-15",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-16",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-4(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-3(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5(11)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-4(10)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-22",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-13",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-15",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-20",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-21",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-22",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-39",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-2(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": true,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-17",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": false,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-22",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-7(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    }
+   ],
+   "policies": [
+    {
+     "name": "Access Control Policy (Demo)",
+     "status": "published",
+     "assessment_status": "compliant",
+     "maturity": 3
+    }
+   ],
+   "risks": [
+    {
+     "title": "Deficient control AC-19: Access Control for Mobile Devices",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-17: Remote Access",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-19: Access Control for Mobile Devices",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-22: Publicly Accessible Content",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AT-2: Literacy Training and Awareness",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AT-3: Role-based Training",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-1: Policy and Procedures",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-3: Content of Audit Records",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-5: Response to Audit Logging Process Failures",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-2: Account Management",
+     "likelihood": 3,
+     "impact": 3,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-8: System Use Notification",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-18: Wireless Access",
+     "likelihood": 3,
+     "impact": 3,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "unaddressed"
+    },
+    {
+     "title": "DEMO: Supplier phishing leads to stolen credentials",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "mitigated"
+    },
+    {
+     "title": "DEMO: Unpatched web server is exploited",
+     "likelihood": 3,
+     "impact": 5,
+     "residual_likelihood": 3,
+     "residual_impact": 5,
+     "status": "unaddressed"
+    },
+    {
+     "title": "DEMO: Payroll data sent to the wrong recipient",
+     "likelihood": 2,
+     "impact": 4,
+     "residual_likelihood": 2,
+     "residual_impact": 4,
+     "status": "accepted"
+    },
+    {
+     "title": "DEMO: Legacy file transfer exposes records",
+     "likelihood": 3,
+     "impact": 4,
+     "residual_likelihood": 1,
+     "residual_impact": 2,
+     "status": "avoided"
+    }
+   ],
+   "tasks": [
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Confirm scope of deficient controls",
+     "status": "done",
+     "is_milestone": false,
+     "days": 7
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Update account procedures",
+     "status": "doing",
+     "is_milestone": false,
+     "days": 20
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Patch web servers",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 14
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Evidence collection",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 10
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Ready for review",
+     "status": "todo",
+     "is_milestone": true,
+     "days": 0
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Send evidence index",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 2
+    }
+   ]
+  },
+  {
+   "name": "Maple Health Services (Demo)",
+   "slug": "demo-maple",
+   "users": [
+    {
+     "email": "admin@maple.example",
+     "name": "Alex Admin (demo)",
+     "role": "Org Admin"
+    },
+    {
+     "email": "manager@maple.example",
+     "name": "Morgan Manager (demo)",
+     "role": "Compliance Manager"
+    },
+    {
+     "email": "owner@maple.example",
+     "name": "Casey Owner (demo)",
+     "role": "Control Owner"
+    },
+    {
+     "email": "auditor@maple.example",
+     "name": "Jordan Auditor (demo)",
+     "role": "Auditor"
+    }
+   ],
+   "systems": [
+    {
+     "name": "Corporate Identity Service",
+     "description": "DEMO shared sign-in and account management.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": true
+    },
+    {
+     "name": "Supplier Portal",
+     "description": "DEMO web portal where suppliers exchange purchase orders.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": false
+    },
+    {
+     "name": "Payroll System",
+     "description": "DEMO payroll processing for employees.",
+     "scope": "DEMO: all components, users and data of the service.",
+     "stage": "assess",
+     "is_common_service": false
+    }
+   ],
+   "assessments": [
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-17",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AC-22",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AT-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Corporate Identity Service",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-17",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AC-22",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-2",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-2(2)",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-3",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AT-4",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-1",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-3",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-4",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-5",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": true,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-6",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "AU-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-7(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CM-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "CP-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(8)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-2(12)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-5(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-8(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IA-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "IR-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "MP-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-13",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-14",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-15",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PE-16",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-4(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PL-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "PS-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-3(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-5(11)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "RA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-4(10)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SA-22",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-13",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-15",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-20",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-21",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-22",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SC-39",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SI-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-2(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-10",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11(1)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-11(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Supplier Portal",
+     "control_id": "SR-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-2",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-3",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-7",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-8",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": true,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-14",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-17",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-18",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-19",
+     "status": "deficient",
+     "maturity": 1,
+     "priority": false,
+     "statement": "DEMO: A procedure exists but has not been followed since the last reorganization.",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-20",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AC-22",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-1",
+     "status": "compliant",
+     "maturity": 3,
+     "priority": false,
+     "statement": "DEMO: The IT operations team performs this monthly and keeps the ticket as a record.",
+     "review_state": "approved"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-2(2)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AT-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-8",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-11",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "AU-12",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-3",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-7(4)",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CA-9",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-1",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-2",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-4",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-5",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-6",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    },
+    {
+     "system": "Payroll System",
+     "control_id": "CM-7",
+     "status": "incomplete",
+     "maturity": null,
+     "priority": false,
+     "statement": "",
+     "review_state": "draft"
+    }
+   ],
+   "policies": [
+    {
+     "name": "Access Control Policy (Demo)",
+     "status": "published",
+     "assessment_status": "compliant",
+     "maturity": 3
+    }
+   ],
+   "risks": [
+    {
+     "title": "Deficient control AC-19: Access Control for Mobile Devices",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-17: Remote Access",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-19: Access Control for Mobile Devices",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-22: Publicly Accessible Content",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AT-2: Literacy Training and Awareness",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AT-3: Role-based Training",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-1: Policy and Procedures",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-3: Content of Audit Records",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AU-5: Response to Audit Logging Process Failures",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-2: Account Management",
+     "likelihood": 3,
+     "impact": 3,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-8: System Use Notification",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 4,
+     "residual_impact": 4,
+     "status": "unaddressed"
+    },
+    {
+     "title": "Deficient control AC-18: Wireless Access",
+     "likelihood": 3,
+     "impact": 3,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "unaddressed"
+    },
+    {
+     "title": "DEMO: Supplier phishing leads to stolen credentials",
+     "likelihood": 4,
+     "impact": 4,
+     "residual_likelihood": 3,
+     "residual_impact": 3,
+     "status": "mitigated"
+    },
+    {
+     "title": "DEMO: Unpatched web server is exploited",
+     "likelihood": 3,
+     "impact": 5,
+     "residual_likelihood": 3,
+     "residual_impact": 5,
+     "status": "unaddressed"
+    },
+    {
+     "title": "DEMO: Payroll data sent to the wrong recipient",
+     "likelihood": 2,
+     "impact": 4,
+     "residual_likelihood": 2,
+     "residual_impact": 4,
+     "status": "accepted"
+    },
+    {
+     "title": "DEMO: Legacy file transfer exposes records",
+     "likelihood": 3,
+     "impact": 4,
+     "residual_likelihood": 1,
+     "residual_impact": 2,
+     "status": "avoided"
+    }
+   ],
+   "tasks": [
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Confirm scope of deficient controls",
+     "status": "done",
+     "is_milestone": false,
+     "days": 7
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Update account procedures",
+     "status": "doing",
+     "is_milestone": false,
+     "days": 20
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Patch web servers",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 14
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Evidence collection",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 10
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Ready for review",
+     "status": "todo",
+     "is_milestone": true,
+     "days": 0
+    },
+    {
+     "plan": "Portal remediation (Demo)",
+     "title": "Send evidence index",
+     "status": "todo",
+     "is_milestone": false,
+     "days": 2
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,2917 @@
+openapi: 3.1.0
+info:
+  title: Falcon Assure API
+  version: 0.1.0
+paths:
+  /api/config:
+    get:
+      tags:
+      - public
+      summary: Public Config
+      operationId: public_config_api_config_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/auth/signup:
+    post:
+      summary: Sign Up
+      operationId: sign_up_api_auth_signup_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SignUp'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/auth/login:
+    post:
+      summary: Login
+      operationId: login_api_auth_login_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Credentials'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/auth/mfa/verify:
+    post:
+      summary: Mfa Verify
+      operationId: mfa_verify_api_auth_mfa_verify_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Code'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/auth/mfa/setup:
+    post:
+      summary: Mfa Setup
+      operationId: mfa_setup_api_auth_mfa_setup_post
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/auth/mfa/enable:
+    post:
+      summary: Mfa Enable
+      operationId: mfa_enable_api_auth_mfa_enable_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Code'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/auth/logout:
+    post:
+      summary: Logout
+      operationId: logout_api_auth_logout_post
+      responses:
+        '204':
+          description: Successful Response
+  /api/me:
+    get:
+      summary: Me
+      operationId: me_api_me_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    patch:
+      summary: Update Me
+      operationId: update_me_api_me_patch
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ProfilePatch'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/users:
+    get:
+      summary: List Users
+      description: Every member needs names for owner pickers; the rest needs users:read.
+      operationId: list_users_api_users_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create User
+      operationId: create_user_api_users_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/users/{user_id}:
+    get:
+      summary: User Detail
+      operationId: user_detail_api_users__user_id__get
+      parameters:
+      - name: user_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: User Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    patch:
+      summary: Edit User
+      operationId: edit_user_api_users__user_id__patch
+      parameters:
+      - name: user_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: User Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserPatch'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/roles:
+    get:
+      summary: List Roles
+      operationId: list_roles_api_roles_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Role
+      operationId: create_role_api_roles_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RoleIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/roles/{role_id}:
+    put:
+      summary: Edit Role
+      operationId: edit_role_api_roles__role_id__put
+      parameters:
+      - name: role_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Role Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RoleIn'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/organization:
+    get:
+      summary: Organization
+      operationId: organization_api_organization_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    patch:
+      summary: Edit Organization
+      operationId: edit_organization_api_organization_patch
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrgPatch'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/audit:
+    get:
+      summary: Audit Log
+      operationId: audit_log_api_audit_get
+      parameters:
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          default: 200
+          title: Limit
+      - name: action
+        in: query
+        required: false
+        schema:
+          type: string
+          default: ''
+          title: Action
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/notifications:
+    get:
+      summary: Notifications
+      operationId: notifications_api_notifications_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/notifications/read:
+    post:
+      summary: Mark Read
+      operationId: mark_read_api_notifications_read_post
+      responses:
+        '204':
+          description: Successful Response
+  /api/platform/organizations:
+    get:
+      summary: Platform Orgs
+      operationId: platform_orgs_api_platform_organizations_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/platform/organizations/{org_id}:
+    patch:
+      summary: Platform Status
+      operationId: platform_status_api_platform_organizations__org_id__patch
+      parameters:
+      - name: org_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Org Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/OrgStatus'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/frameworks:
+    get:
+      summary: List Frameworks
+      operationId: list_frameworks_api_frameworks_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Framework
+      operationId: create_framework_api_frameworks_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FrameworkIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/frameworks/{framework_id}/controls:
+    get:
+      summary: List Controls
+      operationId: list_controls_api_frameworks__framework_id__controls_get
+      parameters:
+      - name: framework_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Framework Id
+      - name: q
+        in: query
+        required: false
+        schema:
+          type: string
+          default: ''
+          title: Q
+      - name: family
+        in: query
+        required: false
+        schema:
+          type: string
+          default: ''
+          title: Family
+      - name: offset
+        in: query
+        required: false
+        schema:
+          type: integer
+          default: 0
+          title: Offset
+      - name: limit
+        in: query
+        required: false
+        schema:
+          type: integer
+          default: 50
+          title: Limit
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    post:
+      summary: Add Control
+      operationId: add_control_api_frameworks__framework_id__controls_post
+      parameters:
+      - name: framework_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Framework Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ControlIn'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/frameworks/{framework_id}/controls.csv:
+    get:
+      summary: Export Controls
+      description: Every control with all its information. The first columns match
+        the import format.
+      operationId: export_controls_api_frameworks__framework_id__controls_csv_get
+      parameters:
+      - name: framework_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Framework Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/frameworks/import:
+    post:
+      summary: Import Framework
+      description: 'Columns: control_id, title, statement, family, guidance, parent_control_id,
+        baselines (a;b).'
+      operationId: import_framework_api_frameworks_import_post
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Body_import_framework_api_frameworks_import_post'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/frameworks/{framework_id}:
+    delete:
+      summary: Delete Framework
+      operationId: delete_framework_api_frameworks__framework_id__delete
+      parameters:
+      - name: framework_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Framework Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/mappings:
+    get:
+      summary: List Mappings
+      operationId: list_mappings_api_mappings_get
+      parameters:
+      - name: control_pk
+        in: query
+        required: false
+        schema:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Control Pk
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    post:
+      summary: Create Mapping
+      operationId: create_mapping_api_mappings_post
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/MappingIn'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/mappings/import:
+    post:
+      summary: Import Mappings
+      description: 'Columns: source_id, target_id, relation (equivalent/related),
+        source_note.'
+      operationId: import_mappings_api_mappings_import_post
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Body_import_mappings_api_mappings_import_post'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems:
+    get:
+      summary: List Systems
+      operationId: list_systems_api_systems_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create System
+      operationId: create_system_api_systems_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SystemIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}:
+    get:
+      summary: Read System
+      operationId: read_system_api_systems__system_id__get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    patch:
+      summary: Edit System
+      operationId: edit_system_api_systems__system_id__patch
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SystemPatch'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    delete:
+      summary: Delete System
+      operationId: delete_system_api_systems__system_id__delete
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/controls:
+    post:
+      summary: Select Controls
+      operationId: select_controls_api_systems__system_id__controls_post
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Selection'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/assessments:
+    get:
+      summary: List Assessments
+      operationId: list_assessments_api_systems__system_id__assessments_get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}:
+    get:
+      summary: Read Assessment
+      operationId: read_assessment_api_assessments__assessment_id__get
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    patch:
+      summary: Edit Assessment
+      operationId: edit_assessment_api_assessments__assessment_id__patch
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/AssessmentPatch'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}/submit:
+    post:
+      summary: Submit
+      operationId: submit_api_assessments__assessment_id__submit_post
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}/approve:
+    post:
+      summary: Approve
+      operationId: approve_api_assessments__assessment_id__approve_post
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}/reject:
+    post:
+      summary: Reject
+      operationId: reject_api_assessments__assessment_id__reject_post
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}/comments:
+    post:
+      summary: Comment
+      operationId: comment_api_assessments__assessment_id__comments_post
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CommentIn'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/assessments/{assessment_id}/evidence:
+    post:
+      summary: Upload Evidence
+      operationId: upload_evidence_api_assessments__assessment_id__evidence_post
+      parameters:
+      - name: assessment_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Assessment Id
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Body_upload_evidence_api_assessments__assessment_id__evidence_post'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/evidence/{evidence_id}/download:
+    get:
+      summary: Download Evidence
+      operationId: download_evidence_api_evidence__evidence_id__download_get
+      parameters:
+      - name: evidence_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Evidence Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/evidence/{evidence_id}:
+    delete:
+      summary: Delete Evidence
+      operationId: delete_evidence_api_evidence__evidence_id__delete
+      parameters:
+      - name: evidence_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Evidence Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/inherit:
+    post:
+      summary: Inherit
+      operationId: inherit_api_systems__system_id__inherit_post
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Inherit'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/workflow:
+    get:
+      summary: Workflow
+      operationId: workflow_api_systems__system_id__workflow_get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/advance:
+    post:
+      summary: Advance
+      operationId: advance_api_systems__system_id__advance_post
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/reopen:
+    post:
+      summary: Reopen
+      operationId: reopen_api_systems__system_id__reopen_post
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/migrate:
+    post:
+      summary: Migrate
+      description: 'Copy assessments and evidence across mappings into a new system
+        and report the gaps.
+
+
+        Only an ''equivalent'' mapping carries the status over; anything looser carries
+        the
+
+        text and evidence but leaves the control incomplete for a person to judge.'
+      operationId: migrate_api_systems__system_id__migrate_post
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Migrate'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/report.pdf:
+    get:
+      summary: Assessment Report
+      operationId: assessment_report_api_systems__system_id__report_pdf_get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/ssp.pdf:
+    get:
+      summary: Security Plan
+      operationId: security_plan_api_systems__system_id__ssp_pdf_get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/systems/{system_id}/poam.csv:
+    get:
+      summary: Plan Of Action
+      operationId: plan_of_action_api_systems__system_id__poam_csv_get
+      parameters:
+      - name: system_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: System Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/risks:
+    get:
+      summary: List Risks
+      operationId: list_risks_api_risks_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Risk
+      operationId: create_risk_api_risks_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/risks/{risk_id}:
+    put:
+      summary: Edit Risk
+      operationId: edit_risk_api_risks__risk_id__put
+      parameters:
+      - name: risk_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Risk Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RiskIn'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    delete:
+      summary: Delete Risk
+      operationId: delete_risk_api_risks__risk_id__delete
+      parameters:
+      - name: risk_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Risk Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/risk-dashboard:
+    get:
+      summary: Risk Dashboard
+      operationId: risk_dashboard_api_risk_dashboard_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/plans:
+    get:
+      summary: List Plans
+      operationId: list_plans_api_plans_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Plan
+      operationId: create_plan_api_plans_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PlanIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/plans/{plan_id}:
+    get:
+      summary: Read Plan
+      operationId: read_plan_api_plans__plan_id__get
+      parameters:
+      - name: plan_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Plan Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    delete:
+      summary: Delete Plan
+      operationId: delete_plan_api_plans__plan_id__delete
+      parameters:
+      - name: plan_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Plan Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/plans/{plan_id}/tasks:
+    post:
+      summary: Create Task
+      operationId: create_task_api_plans__plan_id__tasks_post
+      parameters:
+      - name: plan_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Plan Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TaskIn'
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/tasks/{task_id}:
+    put:
+      summary: Edit Task
+      operationId: edit_task_api_tasks__task_id__put
+      parameters:
+      - name: task_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Task Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TaskIn'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    delete:
+      summary: Delete Task
+      operationId: delete_task_api_tasks__task_id__delete
+      parameters:
+      - name: task_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Task Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/policies:
+    get:
+      summary: List Policies
+      operationId: list_policies_api_policies_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Policy
+      operationId: create_policy_api_policies_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PolicyIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/policies/{policy_id}:
+    get:
+      summary: Read Policy
+      operationId: read_policy_api_policies__policy_id__get
+      parameters:
+      - name: policy_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Policy Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+    patch:
+      summary: Edit Policy
+      operationId: edit_policy_api_policies__policy_id__patch
+      parameters:
+      - name: policy_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Policy Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/PolicyPatch'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/policies/{policy_id}/apply:
+    post:
+      summary: Apply Policy
+      description: Apply the policy's assessment to every system that uses one of
+        its controls.
+      operationId: apply_policy_api_policies__policy_id__apply_post
+      parameters:
+      - name: policy_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Policy Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/dashboard:
+    get:
+      summary: Dashboard
+      operationId: dashboard_api_dashboard_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/search:
+    get:
+      summary: Global Search
+      operationId: global_search_api_search_get
+      parameters:
+      - name: q
+        in: query
+        required: true
+        schema:
+          type: string
+          title: Q
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/export/{name}.{fmt}:
+    get:
+      summary: Export
+      operationId: export_api_export__name___fmt__get
+      parameters:
+      - name: name
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Name
+      - name: fmt
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Fmt
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/dashboard.pdf:
+    get:
+      summary: Dashboard Pdf
+      operationId: dashboard_pdf_api_dashboard_pdf_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/report-datasets:
+    get:
+      summary: Report Datasets
+      operationId: report_datasets_api_report_datasets_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/report-templates:
+    get:
+      summary: List Templates
+      operationId: list_templates_api_report_templates_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+    post:
+      summary: Create Template
+      operationId: create_template_api_report_templates_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TemplateIn'
+        required: true
+      responses:
+        '201':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/report-templates/{template_id}:
+    delete:
+      summary: Delete Template
+      operationId: delete_template_api_report_templates__template_id__delete
+      parameters:
+      - name: template_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Template Id
+      responses:
+        '204':
+          description: Successful Response
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/report-templates/{template_id}/run.{fmt}:
+    get:
+      summary: Run Template
+      operationId: run_template_api_report_templates__template_id__run__fmt__get
+      parameters:
+      - name: template_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Template Id
+      - name: fmt
+        in: path
+        required: true
+        schema:
+          type: string
+          title: Fmt
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/status:
+    get:
+      summary: Status
+      operationId: status_api_ai_status_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/ai/drafts:
+    get:
+      summary: Drafts
+      operationId: drafts_api_ai_drafts_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/ai/draft-statement:
+    post:
+      summary: Draft Statement
+      operationId: draft_statement_api_ai_draft_statement_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/review-evidence:
+    post:
+      summary: Review Evidence
+      operationId: review_evidence_api_ai_review_evidence_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/gap-analysis:
+    post:
+      summary: Gap Analysis
+      operationId: gap_analysis_api_ai_gap_analysis_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/suggest-risks:
+    post:
+      summary: Suggest Risks
+      operationId: suggest_risks_api_ai_suggest_risks_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/draft-policy:
+    post:
+      summary: Draft Policy
+      operationId: draft_policy_api_ai_draft_policy_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/chat:
+    post:
+      summary: Chat
+      operationId: chat_api_ai_chat_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Question'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/suggest-mappings:
+    post:
+      summary: Suggest Mappings
+      operationId: suggest_mappings_api_ai_suggest_mappings_post
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Target'
+        required: true
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/drafts/{draft_id}/reject:
+    post:
+      summary: Reject
+      operationId: reject_api_ai_drafts__draft_id__reject_post
+      parameters:
+      - name: draft_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Draft Id
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/ai/drafts/{draft_id}/accept:
+    post:
+      summary: Accept
+      operationId: accept_api_ai_drafts__draft_id__accept_post
+      parameters:
+      - name: draft_id
+        in: path
+        required: true
+        schema:
+          type: integer
+          title: Draft Id
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Decision'
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+        '422':
+          description: Validation Error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HTTPValidationError'
+  /api/billing:
+    get:
+      summary: Billing
+      operationId: billing_api_billing_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/billing/checkout:
+    post:
+      summary: Checkout
+      operationId: checkout_api_billing_checkout_post
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/billing/webhook:
+    post:
+      summary: Webhook
+      description: Called by Stripe, so there is no session; the signature is the
+        authentication.
+      operationId: webhook_api_billing_webhook_post
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/readiness:
+    get:
+      summary: Readiness
+      operationId: readiness_api_readiness_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+  /api/health:
+    get:
+      tags:
+      - public
+      summary: Health
+      description: Liveness plus a real database round trip.
+      operationId: health_api_health_get
+      responses:
+        '200':
+          description: Successful Response
+          content:
+            application/json:
+              schema: {}
+components:
+  schemas:
+    AssessmentPatch:
+      properties:
+        status:
+          anyOf:
+          - type: string
+            pattern: ^(incomplete|compliant|deficient|not_applicable)$
+          - type: 'null'
+          title: Status
+        maturity:
+          anyOf:
+          - type: integer
+            maximum: 5.0
+            minimum: 0.0
+          - type: 'null'
+          title: Maturity
+        target_maturity:
+          anyOf:
+          - type: integer
+            maximum: 5.0
+            minimum: 0.0
+          - type: 'null'
+          title: Target Maturity
+        priority:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Priority
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        statement:
+          anyOf:
+          - type: string
+            maxLength: 20000
+          - type: 'null'
+          title: Statement
+      type: object
+      title: AssessmentPatch
+    Body_import_framework_api_frameworks_import_post:
+      properties:
+        key:
+          type: string
+          title: Key
+        name:
+          type: string
+          title: Name
+        version:
+          type: string
+          title: Version
+        source:
+          type: string
+          title: Source
+        source_url:
+          type: string
+          title: Source Url
+          default: ''
+        target_maturity:
+          type: integer
+          maximum: 5.0
+          minimum: 0.0
+          title: Target Maturity
+          default: 3
+        file:
+          type: string
+          format: binary
+          contentMediaType: application/octet-stream
+          title: File
+      type: object
+      required:
+      - key
+      - name
+      - version
+      - source
+      - file
+      title: Body_import_framework_api_frameworks_import_post
+    Body_import_mappings_api_mappings_import_post:
+      properties:
+        source_framework:
+          type: integer
+          title: Source Framework
+        target_framework:
+          type: integer
+          title: Target Framework
+        file:
+          type: string
+          format: binary
+          contentMediaType: application/octet-stream
+          title: File
+      type: object
+      required:
+      - source_framework
+      - target_framework
+      - file
+      title: Body_import_mappings_api_mappings_import_post
+    Body_upload_evidence_api_assessments__assessment_id__evidence_post:
+      properties:
+        file:
+          type: string
+          format: binary
+          contentMediaType: application/octet-stream
+          title: File
+      type: object
+      required:
+      - file
+      title: Body_upload_evidence_api_assessments__assessment_id__evidence_post
+    Code:
+      properties:
+        code:
+          type: string
+          title: Code
+      type: object
+      required:
+      - code
+      title: Code
+    CommentIn:
+      properties:
+        body:
+          type: string
+          maxLength: 5000
+          minLength: 1
+          title: Body
+      type: object
+      required:
+      - body
+      title: CommentIn
+    ControlIn:
+      properties:
+        control_id:
+          type: string
+          maxLength: 60
+          minLength: 1
+          title: Control Id
+        title:
+          type: string
+          maxLength: 300
+          minLength: 1
+          title: Title
+        family:
+          type: string
+          title: Family
+          default: ''
+        statement:
+          type: string
+          title: Statement
+          default: ''
+      type: object
+      required:
+      - control_id
+      - title
+      title: ControlIn
+    Credentials:
+      properties:
+        email:
+          type: string
+          title: Email
+        password:
+          type: string
+          title: Password
+      type: object
+      required:
+      - email
+      - password
+      title: Credentials
+    Decision:
+      properties:
+        output:
+          anyOf:
+          - additionalProperties: true
+            type: object
+          - type: 'null'
+          title: Output
+      type: object
+      title: Decision
+    FrameworkIn:
+      properties:
+        key:
+          type: string
+          maxLength: 60
+          minLength: 1
+          title: Key
+        name:
+          type: string
+          maxLength: 150
+          minLength: 1
+          title: Name
+        version:
+          type: string
+          maxLength: 40
+          minLength: 1
+          title: Version
+        source:
+          type: string
+          title: Source
+          default: ''
+        target_maturity:
+          type: integer
+          maximum: 5.0
+          minimum: 0.0
+          title: Target Maturity
+          default: 3
+      type: object
+      required:
+      - key
+      - name
+      - version
+      title: FrameworkIn
+    HTTPValidationError:
+      properties:
+        detail:
+          items:
+            $ref: '#/components/schemas/ValidationError'
+          type: array
+          title: Detail
+      type: object
+      title: HTTPValidationError
+    Inherit:
+      properties:
+        service_id:
+          type: integer
+          title: Service Id
+      type: object
+      required:
+      - service_id
+      title: Inherit
+    MappingIn:
+      properties:
+        source_control:
+          type: integer
+          title: Source Control
+        target_control:
+          type: integer
+          title: Target Control
+        relation:
+          type: string
+          title: Relation
+          default: related
+        source_note:
+          type: string
+          title: Source Note
+          default: ''
+      type: object
+      required:
+      - source_control
+      - target_control
+      title: MappingIn
+    Migrate:
+      properties:
+        framework_id:
+          type: integer
+          title: Framework Id
+        name:
+          type: string
+          maxLength: 150
+          minLength: 1
+          title: Name
+      type: object
+      required:
+      - framework_id
+      - name
+      title: Migrate
+    OrgPatch:
+      properties:
+        name:
+          anyOf:
+          - type: string
+            maxLength: 100
+            minLength: 2
+          - type: 'null'
+          title: Name
+        ai_enabled:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Ai Enabled
+        ai_provider:
+          anyOf:
+          - type: string
+            pattern: ^(claude|ollama|mock)$
+          - type: 'null'
+          title: Ai Provider
+        ai_token_limit:
+          anyOf:
+          - type: integer
+            minimum: 0.0
+          - type: 'null'
+          title: Ai Token Limit
+        workflow:
+          anyOf:
+          - additionalProperties:
+              type: boolean
+            type: object
+          - type: 'null'
+          title: Workflow
+      type: object
+      title: OrgPatch
+    OrgStatus:
+      properties:
+        status:
+          type: string
+          pattern: ^(active|suspended)$
+          title: Status
+      type: object
+      required:
+      - status
+      title: OrgStatus
+    PlanIn:
+      properties:
+        name:
+          type: string
+          maxLength: 150
+          minLength: 1
+          title: Name
+        description:
+          type: string
+          title: Description
+          default: ''
+        system_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: System Id
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+      type: object
+      required:
+      - name
+      title: PlanIn
+    PolicyIn:
+      properties:
+        name:
+          type: string
+          maxLength: 150
+          minLength: 1
+          title: Name
+        body:
+          type: string
+          title: Body
+          default: ''
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        review_due:
+          anyOf:
+          - type: string
+            format: date
+          - type: 'null'
+          title: Review Due
+        control_pks:
+          items:
+            type: integer
+          type: array
+          title: Control Pks
+          default: []
+        ai_generated:
+          type: boolean
+          title: Ai Generated
+          default: false
+      type: object
+      required:
+      - name
+      title: PolicyIn
+    PolicyPatch:
+      properties:
+        name:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Name
+        status:
+          anyOf:
+          - type: string
+            pattern: ^(draft|published|retired)$
+          - type: 'null'
+          title: Status
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        review_due:
+          anyOf:
+          - type: string
+            format: date
+          - type: 'null'
+          title: Review Due
+        assessment_status:
+          anyOf:
+          - type: string
+            pattern: ^(incomplete|compliant|deficient)$
+          - type: 'null'
+          title: Assessment Status
+        maturity:
+          anyOf:
+          - type: integer
+            maximum: 5.0
+            minimum: 0.0
+          - type: 'null'
+          title: Maturity
+        control_pks:
+          anyOf:
+          - items:
+              type: integer
+            type: array
+          - type: 'null'
+          title: Control Pks
+        body:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Body
+        ai_generated:
+          type: boolean
+          title: Ai Generated
+          default: false
+      type: object
+      title: PolicyPatch
+    ProfilePatch:
+      properties:
+        language:
+          anyOf:
+          - type: string
+            pattern: ^(en|fr)$
+          - type: 'null'
+          title: Language
+        current_password:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Current Password
+        new_password:
+          anyOf:
+          - type: string
+            maxLength: 200
+            minLength: 12
+          - type: 'null'
+          title: New Password
+      type: object
+      title: ProfilePatch
+    Question:
+      properties:
+        question:
+          type: string
+          maxLength: 2000
+          minLength: 3
+          title: Question
+      type: object
+      required:
+      - question
+      title: Question
+    RiskIn:
+      properties:
+        title:
+          type: string
+          maxLength: 200
+          minLength: 1
+          title: Title
+        description:
+          type: string
+          title: Description
+          default: ''
+        system_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: System Id
+        likelihood:
+          type: integer
+          maximum: 5.0
+          minimum: 1.0
+          title: Likelihood
+        impact:
+          type: integer
+          maximum: 5.0
+          minimum: 1.0
+          title: Impact
+        residual_likelihood:
+          type: integer
+          maximum: 5.0
+          minimum: 1.0
+          title: Residual Likelihood
+        residual_impact:
+          type: integer
+          maximum: 5.0
+          minimum: 1.0
+          title: Residual Impact
+        status:
+          type: string
+          pattern: ^(unaddressed|accepted|avoided|mitigated)$
+          title: Status
+          default: unaddressed
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        treatment:
+          type: string
+          title: Treatment
+          default: ''
+        assessment_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Assessment Id
+      type: object
+      required:
+      - title
+      - likelihood
+      - impact
+      - residual_likelihood
+      - residual_impact
+      title: RiskIn
+    RoleIn:
+      properties:
+        name:
+          type: string
+          maxLength: 60
+          minLength: 1
+          title: Name
+        permissions:
+          additionalProperties:
+            items:
+              type: string
+            type: array
+          type: object
+          title: Permissions
+        requires_mfa:
+          type: boolean
+          title: Requires Mfa
+          default: false
+      type: object
+      required:
+      - name
+      - permissions
+      title: RoleIn
+    Selection:
+      properties:
+        baseline_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Baseline Id
+        control_ids:
+          items:
+            type: string
+          type: array
+          title: Control Ids
+          default: []
+      type: object
+      title: Selection
+    SignUp:
+      properties:
+        organization:
+          type: string
+          maxLength: 100
+          minLength: 2
+          title: Organization
+        name:
+          type: string
+          maxLength: 100
+          minLength: 1
+          title: Name
+        email:
+          type: string
+          format: email
+          title: Email
+        password:
+          type: string
+          maxLength: 200
+          minLength: 12
+          title: Password
+      type: object
+      required:
+      - organization
+      - name
+      - email
+      - password
+      title: SignUp
+    SystemIn:
+      properties:
+        name:
+          type: string
+          maxLength: 150
+          minLength: 1
+          title: Name
+        description:
+          type: string
+          title: Description
+          default: ''
+        scope:
+          type: string
+          title: Scope
+          default: ''
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        framework_id:
+          type: integer
+          title: Framework Id
+        baseline_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Baseline Id
+        attributes:
+          items:
+            type: string
+          type: array
+          title: Attributes
+          default: []
+        is_common_service:
+          type: boolean
+          title: Is Common Service
+          default: false
+      type: object
+      required:
+      - name
+      - framework_id
+      title: SystemIn
+    SystemPatch:
+      properties:
+        name:
+          anyOf:
+          - type: string
+            maxLength: 150
+            minLength: 1
+          - type: 'null'
+          title: Name
+        description:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Description
+        scope:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Scope
+        owner_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Owner Id
+        attributes:
+          anyOf:
+          - items:
+              type: string
+            type: array
+          - type: 'null'
+          title: Attributes
+        is_common_service:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Is Common Service
+      type: object
+      title: SystemPatch
+    Target:
+      properties:
+        assessment_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Assessment Id
+        evidence_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Evidence Id
+        system_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: System Id
+        control_pks:
+          items:
+            type: integer
+          type: array
+          title: Control Pks
+          default: []
+        source_framework:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Source Framework
+        target_framework:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Target Framework
+        family:
+          type: string
+          title: Family
+          default: ''
+      type: object
+      title: Target
+    TaskIn:
+      properties:
+        title:
+          type: string
+          maxLength: 200
+          minLength: 1
+          title: Title
+        parent_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Parent Id
+        depends_on:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Depends On
+        assignee_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Assignee Id
+        start_date:
+          type: string
+          format: date
+          title: Start Date
+        due_date:
+          type: string
+          format: date
+          title: Due Date
+        status:
+          type: string
+          pattern: ^(todo|doing|done)$
+          title: Status
+          default: todo
+        is_milestone:
+          type: boolean
+          title: Is Milestone
+          default: false
+        resources:
+          type: string
+          title: Resources
+          default: ''
+        assessment_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Assessment Id
+        risk_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Risk Id
+      type: object
+      required:
+      - title
+      - start_date
+      - due_date
+      title: TaskIn
+    TemplateIn:
+      properties:
+        name:
+          type: string
+          maxLength: 100
+          minLength: 1
+          title: Name
+        dataset:
+          type: string
+          title: Dataset
+        fields:
+          items:
+            type: string
+          type: array
+          minItems: 1
+          title: Fields
+        filters:
+          additionalProperties:
+            type: string
+          type: object
+          title: Filters
+          default: {}
+      type: object
+      required:
+      - name
+      - dataset
+      - fields
+      title: TemplateIn
+    UserIn:
+      properties:
+        name:
+          type: string
+          maxLength: 100
+          minLength: 1
+          title: Name
+        email:
+          type: string
+          format: email
+          title: Email
+        role_id:
+          type: integer
+          title: Role Id
+        password:
+          type: string
+          maxLength: 200
+          minLength: 12
+          title: Password
+        attributes:
+          items:
+            type: string
+          type: array
+          title: Attributes
+          default: []
+      type: object
+      required:
+      - name
+      - email
+      - role_id
+      - password
+      title: UserIn
+    UserPatch:
+      properties:
+        name:
+          anyOf:
+          - type: string
+          - type: 'null'
+          title: Name
+        role_id:
+          anyOf:
+          - type: integer
+          - type: 'null'
+          title: Role Id
+        active:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Active
+        attributes:
+          anyOf:
+          - items:
+              type: string
+            type: array
+          - type: 'null'
+          title: Attributes
+        must_reset:
+          anyOf:
+          - type: boolean
+          - type: 'null'
+          title: Must Reset
+        unlock:
+          type: boolean
+          title: Unlock
+          default: false
+      type: object
+      title: UserPatch
+    ValidationError:
+      properties:
+        loc:
+          items:
+            anyOf:
+            - type: string
+            - type: integer
+          type: array
+          title: Location
+        msg:
+          type: string
+          title: Message
+        type:
+          type: string
+          title: Error Type
+        input:
+          title: Input
+        ctx:
+          type: object
+          title: Context
+      type: object
+      required:
+      - loc
+      - msg
+      - type
+      title: ValidationError

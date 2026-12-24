@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Falcon.Api/Falcon.Api.csproj" />
+    <Project Path="src/Falcon.Data/Falcon.Data.csproj" />
+    <Project Path="src/Falcon.Worker/Falcon.Worker.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Falcon.Tests/Falcon.Tests.csproj" />
+  </Folder>
+</Solution>

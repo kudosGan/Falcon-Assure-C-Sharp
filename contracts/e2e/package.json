@@ -1,0 +1,13 @@
+{
+  "name": "falcon-assure-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test flows",
+    "screenshots": "playwright test screenshots"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}

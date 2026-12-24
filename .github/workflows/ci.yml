@@ -1,0 +1,53 @@
+name: CI
+on:
+  push: { branches: [main] }
+  pull_request:
+
+env:
+  # Throwaway values for the CI database only.
+  OWNER_DB_PASSWORD: ci-owner-password
+  APP_DB_PASSWORD: ci-app-password
+  DB_PORT: "5433"
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      db:
+        image: pgvector/pgvector:pg16
+        env:
+          POSTGRES_USER: falcon_owner
+          POSTGRES_PASSWORD: ci-owner-password
+          POSTGRES_DB: falcon
+        ports: ["5433:5432"]
+        options: --health-cmd "pg_isready -U falcon_owner" --health-interval 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with: { dotnet-version: "10.0.x" }
+      - uses: actions/setup-node@v4
+        with: { node-version: "24" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: dotnet test
+        working-directory: backend
+      - run: npm ci && npm test && npm run build
+        working-directory: frontend
+      - run: npm ci && npm run build
+        working-directory: tutorial
+      # Only the contract tests for finished phases; widen the filter as phases land.
+      - name: Contract tests
+        run: |
+          pip install pytest httpx
+          dotnet run --project backend/src/Falcon.Api -- migrate
+          nohup dotnet run --project backend/src/Falcon.Api > api.log 2>&1 &
+          timeout 90 sh -c 'until curl -sf http://localhost:8100/api/health; do sleep 2; done'
+          API_BASE_URL=http://localhost:8100 pytest -q contracts/api_tests -k health
+  compose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          printf 'OWNER_DB_PASSWORD=ci-owner-password\nAPP_DB_PASSWORD=ci-app-password\n' > .env
+          docker compose up -d --build --wait api web
+          curl -sf http://localhost:5273/api/health

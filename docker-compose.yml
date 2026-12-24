@@ -1,0 +1,64 @@
+name: falcan-csharp
+
+x-env: &env
+  DB_HOST: db
+  DB_PORT: "5432"
+  OWNER_DB_PASSWORD: ${OWNER_DB_PASSWORD:?set in .env}
+  APP_DB_PASSWORD: ${APP_DB_PASSWORD:?set in .env}
+  PRODUCT_NAME: ${PRODUCT_NAME:-Falcon Assure}
+  DEPLOYMENT_MODE: ${DEPLOYMENT_MODE:-multi}
+  DEMO_MODE: ${DEMO_MODE:-false}
+  APP_ORIGIN: ${APP_ORIGIN:-http://localhost:5273}
+  ACADEMY_URL: ${ACADEMY_URL:-http://localhost:4421}
+  REDIS_URL: redis://redis:6379/0
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: falcon_owner
+      POSTGRES_PASSWORD: ${OWNER_DB_PASSWORD:?set in .env}
+      POSTGRES_DB: falcon
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "falcon_owner", "-d", "falcon"]
+      interval: 3s
+      retries: 30
+  redis:
+    image: valkey/valkey:8-alpine   # Redis-compatible, BSD licence
+  mailpit:
+    image: axllent/mailpit:latest
+    ports: ["127.0.0.1:8125:8025"]
+  setup:
+    build: { context: ./backend, target: api }
+    command: ["migrate"]
+    environment: *env
+    depends_on:
+      db: { condition: service_healthy }
+  api:
+    build: { context: ./backend, target: api }
+    environment: *env
+    ports: ["127.0.0.1:8100:8000"]
+    volumes: [uploads:/srv/uploads]
+    depends_on:
+      setup: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "dotnet", "Falcon.Api.dll", "healthcheck"]
+      interval: 10s
+      retries: 10
+  worker:
+    build: { context: ./backend, target: worker }
+    environment: *env
+    depends_on:
+      setup: { condition: service_completed_successfully }
+      redis: { condition: service_started }
+  web:
+    build: ./frontend
+    ports: ["127.0.0.1:5273:8080"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  dbdata:
+  uploads:
